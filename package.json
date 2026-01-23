@@ -850,7 +850,7 @@
     "fs-extra": "^7.0.1",
     "glob": "^7.1.4",
     "hdkey": "^1.1.1",
-    "lodash": "4.17.21",
+    "lodash": "4.17.23",
     "mkdirp": "^1.0.4",
     "request": "^2.88.0",
     "request-promise": "^4.2.4",
